@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the maui-shelf package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-shelf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-03-12 17:23+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +32,7 @@ msgstr "Izstrādātājs"
 #: src/main.cpp:60
 #, kde-format
 msgid "Peruse Developers"
-msgstr "„Peruse“ izstrādātājs"
+msgstr "„Peruse“ izstrādātāji"
 
 #: src/models/placesmodel.cpp:8
 #, kde-format
@@ -77,7 +78,7 @@ msgstr "Nosaukums"
 #: src/views/cloud/CloudView.qml:36
 #, kde-format
 msgid "Add date"
-msgstr "Pievienot datumu"
+msgstr "Pievienošanas datums"
 
 #: src/views/cloud/CloudView.qml:42
 #, kde-format
@@ -188,7 +189,7 @@ msgstr "Par"
 #: src/views/library/LibraryView.qml:184
 #, kde-format
 msgid "Filter..."
-msgstr "Filtrēt..."
+msgstr "Filtrēt…"
 
 #: src/views/library/LibraryView.qml:215
 #, kde-format
@@ -233,7 +234,7 @@ msgstr "Te būs redzamas jūsu birkas"
 #: src/views/SettingsDialog.qml:53
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/views/SettingsDialog.qml:71
 #, kde-format
@@ -245,7 +246,8 @@ msgstr "Skenēt automātiski"
 msgid ""
 "Scan all the document sources on startup to keep your collection up to date."
 msgstr ""
-"Ieslēdzoties skenēt visus dokumentu avotus, lai tie vienmēr būtu aktuāli."
+"Palaižot programmu, skenēt visus dokumentu avotus, lai kolekcija vienmēr "
+"būtu aktuāla."
 
 #: src/views/SettingsDialog.qml:85
 #, kde-format
