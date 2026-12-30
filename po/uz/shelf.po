@@ -289,12 +289,12 @@ msgstr "Köriş uçun hujjat faylini oçing"
 #: src/views/Viewer/Viewer.qml:64
 #, kde-format
 msgid "Browser"
-msgstr "Körüvçi"
+msgstr "Köruvçi"
 
 #: src/views/Viewer/Viewer.qml:90
 #, kde-format
 msgid "Doodle"
-msgstr "Çizğiç"
+msgstr "Çiziş"
 
 #: src/views/Viewer/Viewer.qml:116
 #, kde-format
